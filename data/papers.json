@@ -1,6 +1,22 @@
 {
-  "last_updated": "2026-12-04T13:19:03.252454+00:00",
+  "last_updated": "2026-12-05T06:18:21.001558+00:00",
   "papers": [
+    {
+      "id": "1c48cb9366e3df2c",
+      "title": "Reverberation Enhancement System Design and Operation: A Case Study",
+      "authors": "Gian Marco De Bortoli, Janis Heldmann, Karolina Prawda, Sebastian J. Schlecht, Tapio Lokki",
+      "affiliations": "",
+      "abstract": "Multipurpose concert venues require adjustable acoustics to accommodate a wide range of musical genres. Reverberation enhancement systems offer a practical way to achieve such flexibility. While they have been extensively installed in concert halls, the literature includes only few examples in smaller and less conventional spaces. This paper presents the design and implementation of a reverberation enhancement system installed in a renowned Finnish multipurpose concert venue. The venue is optimized for amplified music, and the system is used to support nonamplified performances. In addition to virtual room auralization, the installation is used as a performance mixing tool. The system comprises six stage microphones, 40 loudspeakers distributed across the stage and audience area, and a digital signal processor that implements an artificial reverberator. The digital signal processor enables control over the reverberation time while ensuring real-time operation, feedback stability, and intuitive control via a user interface. This paper describes the underlying design principles, system architecture, and implementation strategy that enable these features. System performance is evaluated using both objective acoustic metrics and qualitative insights from the operating sound engineer. To support transparency and reproducibility, all measurement data used in the analysis is made freely available online.",
+      "journal": "AES",
+      "journal_full": "Journal of the Audio Engineering Society",
+      "doi": "10.17743/jaes.2026.0292",
+      "url": "https://doi.org/10.17743/jaes.2026.0292",
+      "published": "2026-12-04",
+      "is_oa": false,
+      "oa_url": "",
+      "image_url": "",
+      "fetched_at": "2026-12-05T06:17:50.417192+00:00"
+    },
     {
       "id": "3b851eec070ec693",
       "title": "BL3SS: Binaural Localization Beyond Geometric Limitations and Room Reverberation",

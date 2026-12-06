@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T06:18:21.001558+00:00",
+  "last_updated": "2026-12-06T06:02:03.525310+00:00",
   "papers": [
     {
       "id": "1c48cb9366e3df2c",
@@ -16,6 +16,54 @@
       "oa_url": "",
       "image_url": "",
       "fetched_at": "2026-12-05T06:17:50.417192+00:00"
+    },
+    {
+      "id": "eb6197128e8f72a8",
+      "title": "Perceptually-Driven Tuning of the Open Binaural Renderer",
+      "authors": "Katarzyna Sochaczewska, Tomasz Rudzki, Luca Resti, Jan Skoglund, Felicia Lim, Jani Huoponen, Gavin Kearney",
+      "affiliations": "",
+      "abstract": "This paper presents a methodology for extensive evaluation and tuning of the Open Binaural Renderer (OBR) library, developed for Eclipsa Audio, a spatial audio container based on the Immersive Audio Model and Format (IAMF) specification. This evaluation informs the iterative refinement of the renderer, leading to the creation of binaural filter profiles and improvements in spatial and timbral fidelity. The study focuses on channel-based audio content in a 7.1.4 loudspeaker layout. The study follows an extended three-stage evaluation. A pilot study gathered Overall Listening Experience (OLE) ratings and qualitative feedback, an intermediate study investigated the influence of Ambisonic order, and the main study examined Envelopment, Externalisation, Timbral Balance, Voice Quality and OLE. Listening test results are presented, comparing OBR with established rendering solutions, alongside a novel objective analysis framework based on entropy measures and interaural coherence to investigate perceptual differences. The framework combines Energy Entropy (EE), Spectral Entropy (SE), Spherical Acoustic Spatial Entropy (SASE) and Interaural Coherence (IC), revealing that SE consistently tracks Timbral Balance, IC distinguishes the OBR profiles from benchmark renderers, and SASE predicts OLE and Timbral Balance. As a result of the iterative refinement detailed in this work, OBR v2_Ambient performs at or above three commercial renderers.",
+      "journal": "arXiv",
+      "journal_full": "arXiv (Audio & Acoustics)",
+      "doi": "arXiv:2612.06005v1",
+      "url": "https://arxiv.org/abs/2612.06005v1",
+      "published": "2026-12-03",
+      "is_oa": true,
+      "oa_url": "https://arxiv.org/abs/2612.06005v1",
+      "image_url": "",
+      "fetched_at": "2026-12-06T06:02:02.947151+00:00"
+    },
+    {
+      "id": "20ba157be40c9ca2",
+      "title": "Long-Form Joint Speech and Gesture Synthesis from Text with Diffusion Forcing",
+      "authors": "Sen Yan, Éva Székely, Jonas Beskow, Gustav Eje Henter",
+      "affiliations": "",
+      "abstract": "Humans engaged in face-to-face conversation utilize both speech and gesture for communication, motivating recent research into systems that jointly synthesize speech audio and 3D hand-and-body gesture motion from input text. However, maintaining coherent multimodal generation over extended durations remains challenging. In response, we present Mahjong, a unified flow-matching framework for jointly generating long-form speech and 3D gestures directly from text. We develop a three-tier noise schedule inspired by Diffusion Forcing to enable stable chunk-wise autoregressive continuation. Mahjong also supports voice and gesture-style imitation. Extensive evaluations against nine speech-driven gesture-generation (SDG) systems and two text-conditioned joint speech-and-gesture-generation (TTSG) systems demonstrate high speech quality, strong gesture-generation performance relative to TTSG systems, and competitive gesture synthesis quality and cross-modal alignment compared with SDG systems. Further results show effective voice and gesture-style imitation, stable per-segment generation quality, and temporal continuity at segment boundaries in long-form synthesis.",
+      "journal": "arXiv",
+      "journal_full": "arXiv (Audio & Acoustics)",
+      "doi": "arXiv:2612.05689v1",
+      "url": "https://arxiv.org/abs/2612.05689v1",
+      "published": "2026-12-03",
+      "is_oa": true,
+      "oa_url": "https://arxiv.org/abs/2612.05689v1",
+      "image_url": "",
+      "fetched_at": "2026-12-06T06:02:02.952848+00:00"
+    },
+    {
+      "id": "2b7eae7b2648a2a7",
+      "title": "Reveal Time Distribution Distillation: Accelerating Masked Diffusion Text to Speech",
+      "authors": "Akash Paswan, Srinivasan Umesh",
+      "affiliations": "",
+      "abstract": "Masked discrete diffusion text-to-speech predicts neural codec tokens in parallel, but few-call inference forces irreversible decisions before their context is fully resolved. We develop reveal-time distribution distillation (RTD), which extracts cell-specific targets from a full refinement trajectory for a low-rank few-call adapter. A frozen 32-call teacher and the student share a stage-matched corrupted ground-truth canvas. Each masked cell learns the teacher's soft posterior at its own reveal event. On OmniVoice, RTD reduces LibriSpeech-PC WER from 2.332% to 1.604% at eight calls and from 7.733% to 2.318% at four. It retains 3.360x and 5.819x speedups at eight and four calls with the original sampler. Matched controls support reveal-time posterior supervision and cell-specific reveal times. Paired analysis localizes the correction to difficult decisions, and the English-trained adapters also improve Hindi and Tamil synthesis.",
+      "journal": "arXiv",
+      "journal_full": "arXiv (Audio & Acoustics)",
+      "doi": "arXiv:2612.05282v1",
+      "url": "https://arxiv.org/abs/2612.05282v1",
+      "published": "2026-12-03",
+      "is_oa": true,
+      "oa_url": "https://arxiv.org/abs/2612.05282v1",
+      "image_url": "",
+      "fetched_at": "2026-12-06T06:02:02.960202+00:00"
     },
     {
       "id": "3b851eec070ec693",
@@ -64,6 +112,38 @@
       "oa_url": "https://arxiv.org/abs/2612.03408v1",
       "image_url": "",
       "fetched_at": "2026-12-03T23:57:33.585100+00:00"
+    },
+    {
+      "id": "b91b44b8985b6d85",
+      "title": "GASA: A Structured Alignment Benchmark for Text-to-Audio Generation",
+      "authors": "Yuan Zhang, Sripathi Sridhar, Amy K. Hoover, Swen E. Gaudl, Mark J. Nelson, Mark Cartwright",
+      "affiliations": "",
+      "abstract": "Text-to-audio generation has advanced faster than the methods used to evaluate it. Models are known to miss parts of a prompt, but prevailing measures judge a generated clip against its prompt as a whole and cannot show which parts are missed or where research should focus. We introduce the Generative Audio Structured Alignment (GASA) benchmark. GASA treats prompt fidelity as structured alignment, organizing the properties of a scene description into 25 fields and judging each field with a large audio-language model. Because such judges may answer from text-only priors without listening, we validate judge probes on real caption-audio pairs against a Gaussian-noise control, keeping for each field the probe whose accuracy depends most on the audio. Human raters answering the same probes on generated clips confirm that the judge detects 23 of the 25 fields in generated audio and set the ceiling each field score can attain. Using this validated judge, we evaluate 11 models on 2,500 generation prompts (100 per field). Scores vary far more across fields than across models, and every model leaves several fields near the control. Source identity is strongest, static acoustic properties weakest, and pitch and timbre are rendered more faithfully as changes than as static levels. GASA pinpoints where each model fails, giving researchers specific targets and a measure of progress toward models that realize every part of a prompt.",
+      "journal": "arXiv",
+      "journal_full": "arXiv (Audio & Acoustics)",
+      "doi": "arXiv:2612.04530v1",
+      "url": "https://arxiv.org/abs/2612.04530v1",
+      "published": "2026-12-02",
+      "is_oa": true,
+      "oa_url": "https://arxiv.org/abs/2612.04530v1",
+      "image_url": "",
+      "fetched_at": "2026-12-06T06:02:02.968172+00:00"
+    },
+    {
+      "id": "45e4fcfdafd6f077",
+      "title": "BL3SS: Binaural Localization Beyond Geometric Limitations and Room Reverberation",
+      "authors": "Hongju Jeong, Jung-Woo Choi",
+      "affiliations": "",
+      "abstract": "Binaural localization aims to estimate sound source positions using only two acoustic sensors, providing a computationally efficient surrogate for human spatial hearing. However, human-level localization in complex auditory scenes has yet to be achieved, particularly in reverberant environments with multiple simultaneously active sources. Since a binaural setup places two microphones along a single axis, geometric ambiguities such as front-back and elevation errors occur. Furthermore, localizing multiple overlapping sources remains challenging, as single-axis interchannel cues lack the spatial diversity required to discriminate concurrent sources. Resolving these structural ambiguities and multi-source interactions in diverse acoustic environments has largely been unaddressed in prior works. To overcome these challenges, we introduce BL3SS (Binaural Localization for 3D Spatial Sounds), a novel framework designed for multi-source binaural localization. BL3SS reduces geometric ambiguities at the encoder level by combining a monaural encoder that captures channel-specific spectral cues with an interaural fusion encoder that dynamically models interaural relationships. Furthermore, we integrate the resulting spatial features into an object-centric framework to localize multiple sound sources simultaneously. Rigorous evaluations demonstrate that BL3SS successfully reduces directional ambiguities, exhibits strong robustness against room reverberation, and achieves superior multi-source localization performance that generalizes effectively to real-world environments.",
+      "journal": "arXiv",
+      "journal_full": "arXiv (Audio & Acoustics)",
+      "doi": "arXiv:2612.03887v2",
+      "url": "https://arxiv.org/abs/2612.03887v2",
+      "published": "2026-12-02",
+      "is_oa": true,
+      "oa_url": "https://arxiv.org/abs/2612.03887v2",
+      "image_url": "",
+      "fetched_at": "2026-12-06T06:02:02.973406+00:00"
     },
     {
       "id": "9f5daaf95b37c34e",

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T09:59:29.487758+00:00",
+  "last_updated": "2026-12-09T09:56:52.913801+00:00",
   "papers": [
     {
       "id": "1c48cb9366e3df2c",
@@ -7651,6 +7651,38 @@
       "oa_url": "",
       "image_url": "",
       "fetched_at": "2026-11-25T07:14:02.067401+00:00"
+    },
+    {
+      "id": "acff3c84678273a7",
+      "title": "Vibro-acoustic coupling regulation and broadband sound absorption optimization of a flexible-plate-coupled sonic black-hole absorber",
+      "authors": "Unknown",
+      "affiliations": "",
+      "abstract": "Publication date: 1 March 2027Source: Applied Acoustics, Volume 259Author(s): Ruoxi Tian, Kang Wang, Jinyu Zhao, Songlin Li, Yuhui Yang, Linli Yan, Haixiao Zhang",
+      "journal": "App. Acoustics",
+      "journal_full": "Applied Acoustics",
+      "doi": "",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0003682X26004974?dgcid=rss_sd_all",
+      "published": "",
+      "is_oa": false,
+      "oa_url": "",
+      "image_url": "",
+      "fetched_at": "2026-12-09T09:56:25.527050+00:00"
+    },
+    {
+      "id": "c28bd5623c83dbc6",
+      "title": "Additively manufactured PLA/banana fibre micro-perforated panels: Fabrication and normal-incidence sound absorption performance",
+      "authors": "Unknown",
+      "affiliations": "",
+      "abstract": "Publication date: 1 March 2027Source: Applied Acoustics, Volume 259Author(s): Mohamed Shafeer P P, Jeyaraj Pitchaimani, Mrityunjay Doddamani",
+      "journal": "App. Acoustics",
+      "journal_full": "Applied Acoustics",
+      "doi": "",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0003682X26005037?dgcid=rss_sd_all",
+      "published": "",
+      "is_oa": false,
+      "oa_url": "",
+      "image_url": "",
+      "fetched_at": "2026-12-09T09:56:25.527532+00:00"
     }
   ]
 }

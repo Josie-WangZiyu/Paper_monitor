@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T09:56:52.913801+00:00",
+  "last_updated": "2026-12-10T13:15:34.926754+00:00",
   "papers": [
     {
       "id": "1c48cb9366e3df2c",
@@ -7683,6 +7683,54 @@
       "oa_url": "",
       "image_url": "",
       "fetched_at": "2026-12-09T09:56:25.527532+00:00"
+    },
+    {
+      "id": "6c491827cf66459e",
+      "title": "Multi-degree-of-freedom septum-and-tube-inserted liners for broad-and-low-frequency absorptions",
+      "authors": "Unknown",
+      "affiliations": "",
+      "abstract": "Publication date: 1 March 2027Source: Applied Acoustics, Volume 259Author(s): Shaoqiong Wang, Xianghai Qiu, Lin Du, Bing Chen, Xifeng Chen, Xuliang Liu, Li Liang, Zhen Li",
+      "journal": "App. Acoustics",
+      "journal_full": "Applied Acoustics",
+      "doi": "",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0003682X26005220?dgcid=rss_sd_all",
+      "published": "",
+      "is_oa": false,
+      "oa_url": "",
+      "image_url": "",
+      "fetched_at": "2026-12-10T13:15:26.392268+00:00"
+    },
+    {
+      "id": "89b7c453a2ec63b2",
+      "title": "Hybrid active noise control for self-driven elevators using variable-bandwidth tracking and adaptive line enhancement",
+      "authors": "Unknown",
+      "affiliations": "",
+      "abstract": "Publication date: 1 March 2027Source: Applied Acoustics, Volume 259Author(s): Tengfei Li, Qin He, Luhui Yang, Limin Fan, Mingyang Liu",
+      "journal": "App. Acoustics",
+      "journal_full": "Applied Acoustics",
+      "doi": "",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0003682X26005049?dgcid=rss_sd_all",
+      "published": "",
+      "is_oa": false,
+      "oa_url": "",
+      "image_url": "",
+      "fetched_at": "2026-12-10T13:15:26.392805+00:00"
+    },
+    {
+      "id": "ba296b6b75c53976",
+      "title": "A bidirectionally nestable composite metastructure featuring broadband sound insulation and mechanical robustness",
+      "authors": "Unknown",
+      "affiliations": "",
+      "abstract": "Publication date: 1 March 2027Source: Applied Acoustics, Volume 259Author(s): Lan-Bao Chen, Guo-Shuai Chen, Jin-Shui Yang, He-Hui Zhao, Zhen Wang, Guo-Cai Yu, Lin-Zhi Wu",
+      "journal": "App. Acoustics",
+      "journal_full": "Applied Acoustics",
+      "doi": "",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0003682X26004913?dgcid=rss_sd_all",
+      "published": "",
+      "is_oa": false,
+      "oa_url": "",
+      "image_url": "",
+      "fetched_at": "2026-12-10T13:15:26.394034+00:00"
     }
   ]
 }

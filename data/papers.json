@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T13:15:34.926754+00:00",
+  "last_updated": "2026-12-11T13:52:58.888474+00:00",
   "papers": [
     {
       "id": "1c48cb9366e3df2c",
@@ -7731,6 +7731,22 @@
       "oa_url": "",
       "image_url": "",
       "fetched_at": "2026-12-10T13:15:26.394034+00:00"
+    },
+    {
+      "id": "3d468215d4ae3813",
+      "title": "Streaming binaural speech rendering with acoustic propagation modeling and neural refinement",
+      "authors": "Unknown",
+      "affiliations": "",
+      "abstract": "Publication date: 1 March 2027Source: Applied Acoustics, Volume 259Author(s): Xikun Lu, Yunda Chen, Xianquan Jiang, Jinqiu Sang",
+      "journal": "App. Acoustics",
+      "journal_full": "Applied Acoustics",
+      "doi": "",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0003682X26005219?dgcid=rss_sd_all",
+      "published": "",
+      "is_oa": false,
+      "oa_url": "",
+      "image_url": "",
+      "fetched_at": "2026-12-11T13:52:54.872712+00:00"
     }
   ]
 }

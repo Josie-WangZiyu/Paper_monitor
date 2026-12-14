@@ -1,6 +1,38 @@
 {
-  "last_updated": "2026-12-13T11:54:46.198801+00:00",
+  "last_updated": "2026-12-14T12:42:40.415090+00:00",
   "papers": [
+    {
+      "id": "6052377eca6c001f",
+      "title": "Active Listening: Learning to Move for Embodied Target Speech Extraction",
+      "authors": "Yuanhang Qian, Hanchen Pei, Hao Zhang, Gongping Huang",
+      "affiliations": "",
+      "abstract": "Conventional microphone array processing assumes a fixed sensor configuration and improves signal acquisition primarily by optimizing beamforming coefficients. In embodied perception, the observations of a mobile array depend on its pose. Changing the pose alters the relative contributions of direct sound, reverberation, and spatial interference in the recorded signals. Array pose therefore constitutes an important yet underexplored control variable for target speech extraction (TSE) in robotic auditory scenarios. In this paper, we define the active listening task as controlling the pose of a microphone array to acquire observations that improve target speech extraction. We formulate this task as a causal sequential decision process and introduce a novel reinforcement learning framework termed Active Listening Proximal Policy Optimization (AL-PPO). At each step, the robot records a multichannel audio window at its current pose, uses a fixed beamformer to construct part of its observation, and selects a discrete action based on its observation history. At each step, the robot records an audio window at its current pose, constructs an observation using the fixed beamformer, and selects a discrete motion action based on a novel multi-window mean quality reward mechanism. AL-PPO is trained in two stages through expert-guided behavior cloning followed by PPO fine-tuning. Under the same recording budget, the learned policy consistently achieves higher target speech quality than static-array baselines. These results establish physical motion as a complementary control mechanism for target speaker extraction, providing a solid foundation for active listening in embodied acoustic systems.",
+      "journal": "arXiv",
+      "journal_full": "arXiv (Audio & Acoustics)",
+      "doi": "arXiv:2612.18140v1",
+      "url": "https://arxiv.org/abs/2612.18140v1",
+      "published": "2026-12-11",
+      "is_oa": true,
+      "oa_url": "https://arxiv.org/abs/2612.18140v1",
+      "image_url": "",
+      "fetched_at": "2026-12-14T12:42:39.811129+00:00"
+    },
+    {
+      "id": "cd849cd7e37ed081",
+      "title": "Low-Complexity Multi-Channel Target Speaker Extraction on Hearables with Seamless Speaker Enrollment",
+      "authors": "Tongtao Ling, Pengjie Shen, Shulin He, Yuxuan Ma, Yue Qiao, Fan Fan, Zhong-Qiu Wang",
+      "affiliations": "",
+      "abstract": "In noisy-reverberant conditions with multiple concurrent speakers, multi-channel target speaker extraction (MC-TSE) can be designed to enable a selective hearing experience on hearable devices by extracting, in real time, the speech of a targeted speaker the wearer wants to hear. On hearables, this is a challenging task as they are edge devices with limited computing capabilities. In addition, existing TSE systems are typically conditioned on a speaker embedding extracted from a pre-recorded enrollment utterance of the target speaker, requiring the target speaker to provide a reference utterance beforehand. On hearables, such an enrollment procedure can be inconvenient for everyday use, as the wearer, in an environment with multiple speakers, may want to hear a speaker currently active, but not enrolled beforehand. In this context, we propose a real-time, ultra-low-complexity MC-TSE system that enables online target speaker enrollment during natural conversation in noisy-reverberant, multi-speaker conditions, a paradigm we refer to as seamless speaker enrollment. Specifically, an enrollment network exploits spatial cues to enhance a target speaker located within a $\\pm30^\\circ$ range surrounding the frontal direction while suppressing interferences outside, and simultaneously computes a frequency-aware speaker embedding from the enhanced target speech in a causal, streaming manner. This embedding is then used to condition a causal, lightweight TSE network. The enrollment network has only $0.12$ M parameters and a computational cost of 1.05 GMACs/s, while the streaming TSE network requires 0.11 M parameters and 0.94 GMACs/s. Evaluation results on real-recorded noisy-reverberant multi-speaker mixtures show strong performance. Deployment on a hearable prototype further confirms the effectiveness.",
+      "journal": "arXiv",
+      "journal_full": "arXiv (Audio & Acoustics)",
+      "doi": "arXiv:2612.18019v1",
+      "url": "https://arxiv.org/abs/2612.18019v1",
+      "published": "2026-12-11",
+      "is_oa": true,
+      "oa_url": "https://arxiv.org/abs/2612.18019v1",
+      "image_url": "",
+      "fetched_at": "2026-12-14T12:42:39.812047+00:00"
+    },
     {
       "id": "87ea4ebd1d7ece89",
       "title": "Learning Acoustic Scene Decomposition",

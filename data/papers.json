@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T04:08:48.193752+00:00",
+  "last_updated": "2026-12-19T04:03:12.335569+00:00",
   "papers": [
     {
       "id": "bccadec9c01ff917",
@@ -8275,6 +8275,38 @@
       "oa_url": "",
       "image_url": "",
       "fetched_at": "2026-12-13T11:54:29.500598+00:00"
+    },
+    {
+      "id": "b3432d40ffe1fc0e",
+      "title": "Empirical model of random incidence sound absorption of Miura-pattern origami panels",
+      "authors": "Unknown",
+      "affiliations": "",
+      "abstract": "Publication date: 1 March 2027Source: Applied Acoustics, Volume 259Author(s): Miha Brojan, Luka Čurović, Jurij Prezelj",
+      "journal": "App. Acoustics",
+      "journal_full": "Applied Acoustics",
+      "doi": "",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0003682X26005372?dgcid=rss_sd_all",
+      "published": "",
+      "is_oa": false,
+      "oa_url": "",
+      "image_url": "",
+      "fetched_at": "2026-12-19T04:02:41.006866+00:00"
+    },
+    {
+      "id": "e877c4b1dcc94008",
+      "title": "Analysis of parameter coupling mechanism and broadband sound absorption design of hybrid micro-perforated panel metastructures",
+      "authors": "Unknown",
+      "affiliations": "",
+      "abstract": "Publication date: 1 March 2027Source: Applied Acoustics, Volume 259Author(s): Liang-en Huang, Fei Wu, Xiaohui Bian",
+      "journal": "App. Acoustics",
+      "journal_full": "Applied Acoustics",
+      "doi": "",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0003682X26005360?dgcid=rss_sd_all",
+      "published": "",
+      "is_oa": false,
+      "oa_url": "",
+      "image_url": "",
+      "fetched_at": "2026-12-19T04:02:41.007270+00:00"
     }
   ]
 }

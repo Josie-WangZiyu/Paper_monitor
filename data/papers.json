@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T04:03:12.335569+00:00",
+  "last_updated": "2026-12-20T03:51:12.699161+00:00",
   "papers": [
     {
       "id": "bccadec9c01ff917",
@@ -8307,6 +8307,22 @@
       "oa_url": "",
       "image_url": "",
       "fetched_at": "2026-12-19T04:02:41.007270+00:00"
+    },
+    {
+      "id": "b5b765bfb78896c0",
+      "title": "Low-frequency sound attenuation in liquid-filled pipes with periodically installed Helmholtz resonators: Band-gap mechanisms, parametric regulation and nonlinear effects",
+      "authors": "Unknown",
+      "affiliations": "",
+      "abstract": "Publication date: 1 March 2027Source: Applied Acoustics, Volume 259Author(s): Jianghai Wu, Yuan Fang, Mingsong Zou, Yong Duan, Lingwen Jiang",
+      "journal": "App. Acoustics",
+      "journal_full": "Applied Acoustics",
+      "doi": "",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0003682X26005189?dgcid=rss_sd_all",
+      "published": "",
+      "is_oa": false,
+      "oa_url": "",
+      "image_url": "",
+      "fetched_at": "2026-12-20T03:50:40.671946+00:00"
     }
   ]
 }

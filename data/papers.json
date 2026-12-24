@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T04:57:43.146585+00:00",
+  "last_updated": "2026-12-24T05:02:54.242844+00:00",
   "papers": [
     {
       "id": "2ceb20fe03ae2964",
@@ -8419,6 +8419,22 @@
       "oa_url": "",
       "image_url": "",
       "fetched_at": "2026-12-20T03:50:40.671946+00:00"
+    },
+    {
+      "id": "0cf2723f9a3784b0",
+      "title": "Improving speech intelligibility in noise using bone conduction communication",
+      "authors": "Unknown",
+      "affiliations": "",
+      "abstract": "Publication date: 1 March 2027Source: Applied Acoustics, Volume 259Author(s): Pasquale Bottalico, Virginia Tardini, Giulia Fusari, Charles J. Nudelman",
+      "journal": "App. Acoustics",
+      "journal_full": "Applied Acoustics",
+      "doi": "",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0003682X26005414?dgcid=rss_sd_all",
+      "published": "",
+      "is_oa": false,
+      "oa_url": "",
+      "image_url": "",
+      "fetched_at": "2026-12-24T05:02:42.830528+00:00"
     }
   ]
 }

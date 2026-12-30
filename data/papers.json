@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T06:05:15.728181+00:00",
+  "last_updated": "2026-12-30T05:10:06.637404+00:00",
   "papers": [
     {
       "id": "6dab6c1b743e75b4",
@@ -8611,6 +8611,22 @@
       "oa_url": "",
       "image_url": "",
       "fetched_at": "2026-12-24T05:02:42.830528+00:00"
+    },
+    {
+      "id": "99d5ae753871c7ab",
+      "title": "Design and sound absorption performance of cascaded low-frequency broadband sound absorber based on microperforations and embedded-neck Helmholtz resonators",
+      "authors": "Unknown",
+      "affiliations": "",
+      "abstract": "Publication date: 1 March 2027Source: Applied Acoustics, Volume 259Author(s): Yinfeng Yan, Yan Ma, Silong Wang, Tao Ma",
+      "journal": "App. Acoustics",
+      "journal_full": "Applied Acoustics",
+      "doi": "",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0003682X26005554?dgcid=rss_sd_all",
+      "published": "",
+      "is_oa": false,
+      "oa_url": "",
+      "image_url": "",
+      "fetched_at": "2026-12-30T05:09:42.043235+00:00"
     }
   ]
 }

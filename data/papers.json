@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T05:10:06.637404+00:00",
+  "last_updated": "2026-12-31T05:13:14.348418+00:00",
   "papers": [
     {
       "id": "6dab6c1b743e75b4",
@@ -8627,6 +8627,22 @@
       "oa_url": "",
       "image_url": "",
       "fetched_at": "2026-12-30T05:09:42.043235+00:00"
+    },
+    {
+      "id": "e21f7c462f8f08b3",
+      "title": "Physics–guided deep learning design of impedance–coordinated hybrid composite metamaterials for ultra–broadband sound absorption",
+      "authors": "Unknown",
+      "affiliations": "",
+      "abstract": "Publication date: 1 March 2027Source: Applied Acoustics, Volume 259Author(s): Yinghang Chen, Xiaolong Chen, Zhongjian Mei, Huiting Huan, Chi Xu, Yong–Hua Yu, Yuanyuan Li, Xing Li, Tongyang Shi, Weichun Huang, Ming–Hui Lu",
+      "journal": "App. Acoustics",
+      "journal_full": "Applied Acoustics",
+      "doi": "",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0003682X26005323?dgcid=rss_sd_all",
+      "published": "",
+      "is_oa": false,
+      "oa_url": "",
+      "image_url": "",
+      "fetched_at": "2026-12-31T05:13:03.765914+00:00"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T05:37:23.879528+00:00",
+  "last_updated": "2027-01-02T05:00:18.360660+00:00",
   "papers": [
     {
       "id": "6dab6c1b743e75b4",
@@ -8643,6 +8643,22 @@
       "oa_url": "",
       "image_url": "",
       "fetched_at": "2026-12-31T05:13:03.765914+00:00"
+    },
+    {
+      "id": "a881ef1e9c924e43",
+      "title": "Room acoustic design for balancing speech intelligibility and patient confidentiality in multi-bed intensive care units",
+      "authors": "Unknown",
+      "affiliations": "",
+      "abstract": "Publication date: 15 March 2027Source: Applied Acoustics, Volume 260Author(s): Cheol-Ho Jeong, Conn Aiken, Per Hiselius",
+      "journal": "App. Acoustics",
+      "journal_full": "Applied Acoustics",
+      "doi": "",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0003682X26005475?dgcid=rss_sd_all",
+      "published": "",
+      "is_oa": false,
+      "oa_url": "",
+      "image_url": "",
+      "fetched_at": "2027-01-02T05:00:01.569530+00:00"
     }
   ]
 }
